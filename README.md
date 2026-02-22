@@ -1,0 +1,1 @@
+# django-jp-weekday-filter
